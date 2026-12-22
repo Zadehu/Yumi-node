@@ -213,7 +213,7 @@ export const config = {
     audio: {
       quality: 'high',
       encryption: 'aead_xchacha20_poly1305_rtpsize',
-      resamplingQuality: 'best',
+      resamplingQuality: 'fastest',
       loudnessNormalizer: false,
       lookaheadMs: 5,
       gateThresholdLUFS: -60,
